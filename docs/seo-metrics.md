@@ -16,6 +16,78 @@ Families are grouped by URL. "Blog" includes retired posts (merged or noindexed)
 
 ---
 
+## Week ending 2026-11-29 (report 2026-11-30)
+
+Search Console data runs to 28 November (22–28 November). It is the first week that includes S3–S6 (shipped 24–25 November), but only 3–4 days after the deploys.
+
+**Totals**
+
+| Window | Clicks | Impressions | CTR | Avg position |
+|---|---|---|---|---|
+| Last 7 days | 4 | 1.3k (1,318 summed by page) | 0.3 % | 49.2 |
+| Last 28 days | 11 | 3.84k | 0.3 % | 51.8 |
+| Last 3 months | 21 | 6.06k | 0.3 % | 47 |
+| Last week (7 days) | 3 | 1.42k | 0.2 % | 48.5 |
+| Baseline (3 months) | 17 | 4.61k | 0.4 % | 46 |
+
+**By page family, last 7 days**
+
+| Family | Pages with impressions | Clicks | Impressions | Avg position |
+|---|---|---|---|---|
+| Blog (all, incl. retired) | 27 | 0 | 666 | 55.0 |
+| Tools (EN + FR) | 8 | 2 | 212 | 22.1 |
+| City pages | 30 | 1 | 196 | 56.9 |
+| Trade pages (EN + FR) | 15 | 1 | 116 | 62.4 |
+| French guides | 2 | 0 | 47 | 19.0 |
+| Compare | 4 | 0 | 41 | 76.3 |
+| Home (EN + FR) | 2 | 0 | 14 | 46.7 |
+| Provinces | 2 | 0 | 9 | 41.1 |
+| Features (EN + FR) | 0 | 0 | 0 | – |
+| Other (incl. help) | 7 | 0 | 17 | 23.8 |
+
+**What it says**
+- **Clicks:** 4 (last week 3). From the English holdback calculator (position 14.9, 35 impressions), the renovation trade page (57.8), the French tools hub /fr/outils/ (2.7) and a retired www Hamilton window-and-door city URL (17.0).
+- **Totals:** 7-day impressions fell 7 % (1.42k → 1.32k) and average position moved from 48.5 to 49.2, so no change yet. The 3-month window is now above the baseline on clicks (21 vs 17) and impressions (6.06k vs 4.61k); position is about the same (47 vs 46).
+- **Blog:** impressions fell from 1,050 to 666. Two retired posts still take 58 % of them: windows and doors 202 (was 351) and concrete driveway 183 (was 105). Both now return 308 to the kept quoting guides (checked today). The furnace and attic insulation posts no longer show in the top ten. The pillar quote guide sits at 81.4 (78 impressions; was 86.3).
+- **Tools:** the family average improved from 31.4 to 22.1 and took 2 of the 4 clicks. On page 1–2: French markup 5.4, French holdback 6.4, English labour rate 7.3, English holdback 14.9, French hourly rate 15.0 (72 impressions, the family's largest). The French sales-tax calculator sits at 65.6 (38 impressions).
+- **French guides:** the GST/QST guide is at 15.5 (41 impressions); the RBQ licence guide at 42.8 (6).
+- **Kept English guides on page 1–2, small numbers:** tiling 13.3, getting paid 13.4, masonry 16.3 (was 5.0), scaling a business 19.0.
+- **City and trade pages:** both grew in impressions (88 → 196 and 63 → 116) at weak positions (56.9 and 62.4). 30 city URLs got impressions, more than the 6 metros kept, so retired city URLs still collect them. The largest is the French Montréal welder page (71 at 78.4).
+- **Features:** the ten feature pages (EN + FR) had no impressions this week.
+
+**Targets (6 weeks, about 2026-12-31)**
+
+| Target | Now | Status |
+|---|---|---|
+| Average position under 30 | 49.2 (tools 22.1, French guides 19.0) | Not met |
+| At least 5 clicks a week | 4 | Not met |
+| "Discovered – currently not indexed" under 40 | 45 (was 117) | Not met, close |
+| First organic sign-ups (GA4) | not checked | – |
+
+8-week rule (about 2027-01-14): positions have not moved yet site-wide, but this is the first week with S3–S6 in the data. Too early to call.
+
+**Indexing (Pages report, last updated by Google 26 November)**
+
+| Status | Pages |
+|---|---|
+| Indexed | 444 (was 422) |
+| Not indexed | 268 (was 333) |
+| Alternative page with proper canonical (www and other duplicates, harmless) | 189 |
+| Discovered – currently not indexed | 45 (was 117; target under 40) |
+| Page with redirect | 16 |
+| Crawled – currently not indexed | 10 |
+| Excluded by noindex | 4 |
+| Soft 404 | 2 |
+| Not found (404) | 1 (new) |
+| Duplicate, Google chose a different canonical | 1 |
+
+**Actions this week**
+- IndexNow pinged for URLs changed since 25 November: `IndexNow: 5 URLs -> HTTP 200 OK`.
+- **Owner:**
+  - The feature pages still have no impressions. If indexing hasn't been requested for them yet, start there (at most 10 a day), then the new articles and French guides.
+  - Look at the one new 404 and the two soft 404s in the Pages report.
+- **GA4 organic sign-ups:** not checked again (this run has no GA4 access).
+
 ## Week ending 2026-11-23 (first report, 2026-11-25)
 
 Search Console data runs to 23 November (it lags 2 days), so S3–S6 (shipped 24–25 November) aren't in it yet. Treat this as the post-S1/S2 starting point.

@@ -4,7 +4,7 @@
 // so the words explain the rule behind each number. Same line as the province
 // pages: we describe arithmetic and well-known rules, and say "check with" the
 // authority rather than claiming to give tax or legal advice.
-import type { ToolId } from "./seo-slugs";
+import type { ToolId, FeatureId } from "./seo-slugs";
 
 type L = { en: string; fr: string };
 
@@ -410,3 +410,37 @@ export const TOOL_PAGES: Record<ToolId, ToolPage> = {
 };
 
 export const TOOL_ORDER: readonly ToolId[] = ["salesTax", "holdback", "markup", "labourRate"];
+
+// Two feature pages under each calculator: the calculators rank best on the
+// site, and these links pass that to the feature pages (S7 report 2026-12-07).
+type Bi = { en: string; fr: string };
+export const TOOL_FEATURE_TITLE: Bi = { en: "Software for the next step", fr: "Le logiciel pour la suite" };
+export const TOOL_FEATURE_KIND: Bi = { en: "Feature", fr: "Fonctionnalité" };
+export const FEATURE_CARD: Record<FeatureId, { name: Bi; desc: Bi }> = {
+  estimating: {
+    name: { en: "Estimating software", fr: "Logiciel de soumission" },
+    desc: { en: "An itemized quote with the province's taxes, sent as a PDF.", fr: "Une soumission détaillée avec les taxes de la province, envoyée en PDF." },
+  },
+  invoicing: {
+    name: { en: "Invoicing software", fr: "Logiciel de facturation" },
+    desc: { en: "Deposit, progress and final invoices from the accepted quote, holdback included.", fr: "Factures d'acompte, progressives et finales tirées de la soumission acceptée, retenue comprise." },
+  },
+  crm: {
+    name: { en: "Contractor CRM", fr: "CRM pour entrepreneurs" },
+    desc: { en: "Every lead in one pipeline, with follow-ups until it signs.", fr: "Tous vos prospects dans un seul suivi, avec relances jusqu'à la signature." },
+  },
+  "job-costing": {
+    name: { en: "Job costing software", fr: "Logiciel de coût de revient" },
+    desc: { en: "Budget against actual costs on every job, as it runs.", fr: "Le budget comparé aux coûts réels de chaque chantier, en cours de route." },
+  },
+  contracts: {
+    name: { en: "Contracts and e-signature", fr: "Contrats et signature électronique" },
+    desc: { en: "The contract built from the quote, with the holdback terms, signed online.", fr: "Le contrat tiré de la soumission, avec les conditions de retenue, signé en ligne." },
+  },
+};
+export const TOOL_FEATURES: Record<ToolId, readonly [FeatureId, FeatureId]> = {
+  salesTax: ["estimating", "invoicing"],
+  holdback: ["invoicing", "contracts"],
+  markup: ["estimating", "job-costing"],
+  labourRate: ["job-costing", "crm"],
+};

@@ -12,8 +12,8 @@ import { FaqList } from "@/components/faq-list";
 import { useAuth } from "@/hooks/use-auth";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { breadcrumbJsonLd, webPageJsonLd, faqJsonLd, BASE_URL } from "@/data/json-ld";
-import { TOOL_SLUG_PAIRS, toolPath, type ToolId } from "@/data/seo-slugs";
-import { TOOL_PAGES, TOOL_ORDER, TOOL_UI, TOOLS_HUB } from "@/data/tool-pages";
+import { TOOL_SLUG_PAIRS, toolPath, featurePath, type ToolId } from "@/data/seo-slugs";
+import { TOOL_PAGES, TOOL_ORDER, TOOL_UI, TOOLS_HUB, TOOL_FEATURES, TOOL_FEATURE_TITLE, TOOL_FEATURE_KIND, FEATURE_CARD } from "@/data/tool-pages";
 import { CALCULATORS } from "@/components/tools/calculators";
 import { CANADIAN_PROVINCES, PROVINCE_NAMES, TAX_PROFILES, taxComponentLabel, formatRate } from "@/lib/tax-profiles";
 import { marginFromMarkup } from "@/lib/calculators";
@@ -201,7 +201,23 @@ export default function ToolPage() {
         </div>
       </section>
 
-      <section className="sec" id="cta">
+      <section className="sec" id="features" aria-labelledby="tool-features-title">
+        <div className="wrap">
+          <h2 id="tool-features-title" className="eyebrow grey" style={{ marginBottom: 16 }}>{TOOL_FEATURE_TITLE[lang]}</h2>
+          <div className="blog-tools-grid">
+            {TOOL_FEATURES[pair.id].map((f) => (
+              <Link key={f} href={featurePath(lang, f)} className="card blog-tool-card">
+                <span className="blog-tool-kind">{TOOL_FEATURE_KIND[lang]}</span>
+                <span className="blog-tool-name">{FEATURE_CARD[f].name[lang]}</span>
+                <span className="blog-tool-desc">{FEATURE_CARD[f].desc[lang]}</span>
+                <ArrowRight className="chev h-4 w-4" aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="sec soft" id="cta">
         <div className="wrap tool-cta">
           <h2 className="h2">{TOOL_UI.ctaTitle[lang]}</h2>
           <p className="lead">{TOOL_UI.ctaBody[lang]}</p>

@@ -16,6 +16,78 @@ Families are grouped by URL. "Blog" includes retired posts (merged or noindexed)
 
 ---
 
+## Week ending 2026-12-06 (report 2026-12-07)
+
+Search Console data runs to 5 December (29 November – 5 December). It is the first full week after S3–S6 shipped (24–25 November). No site changes were deployed this week.
+
+**Totals**
+
+| Window | Clicks | Impressions | CTR | Avg position |
+|---|---|---|---|---|
+| Last 7 days | 1 | 1.45k (1,472 summed by page) | 0.1 % | 49.7 |
+| Last 28 days | 9 | 5.09k | 0.2 % | 50.7 |
+| Last 3 months | 22 | 7.51k | 0.3 % | 47.6 |
+| Last week (7 days) | 4 | 1.3k | 0.3 % | 49.2 |
+| Baseline (3 months) | 17 | 4.61k | 0.4 % | 46 |
+
+**By page family, last 7 days**
+
+| Family | Pages with impressions | Clicks | Impressions | Avg position |
+|---|---|---|---|---|
+| Blog (all, incl. retired) | 30 | 0 | 606 | 50.7 |
+| Trade pages (EN + FR) | 21 | 0 | 234 | 55.5 |
+| City pages | 20 | 0 | 165 | 60.0 |
+| Features (EN + FR) | 7 | 0 | 145 | 67.2 |
+| Tools (EN + FR) | 7 | 1 | 142 | 25.1 |
+| French guides | 5 | 0 | 88 | 31.3 |
+| Compare | 4 | 0 | 38 | 43.9 |
+| Home (EN + FR) | 2 | 0 | 16 | 23.9 |
+| Provinces | 1 | 0 | 15 | 85.7 |
+| Other (incl. help) | 7 | 0 | 23 | 29.5 |
+
+**What it says**
+- **Clicks:** 1 (last week 4), from the English labour rate calculator (67 impressions, position 31.2; it was 7.3 last week).
+- **Totals:** 7-day impressions rose 10 % (1.32k → 1.45k); average position moved from 49.2 to 49.7, so no change. The 3-month window stays above the baseline on clicks (22 vs 17) and impressions (7.51k vs 4.61k); position is about the same (47.6 vs 46).
+- **Features:** the feature pages show for the first time: 7 of the 10 had impressions (145 in all), mostly deep. Invoicing software 62 at 72.0, French CRM 37 at 73.8, French invoicing 21 at 73.0, estimating software 14 at 59.5. Three sit on page 1–2 with small numbers: French e-signature 11.4 (5), English e-signature 18.5 (2), French quoting software 22.2 (4).
+- **Blog:** impressions fell again, 666 → 606. The two retired posts still take 53 % of them: windows and doors 186 (was 202) and concrete driveway 133 (was 183). The new holdback-by-province article is at 17.3 (31 impressions). The pillar quote guide is at 66.8 (37; was 81.4).
+- **Tools:** the family average moved from 22.1 to 25.1 and impressions from 212 to 142. On page 1–2: French holdback 5.8, French tools hub 6.7, French markup 11.5, English holdback 13.8. French hourly rate 26.7 (was 15.0), English labour rate 31.2 (was 7.3). The French sales-tax calculator had no impressions this week.
+- **French guides:** 5 pages with impressions (was 2), 88 in all (was 47). Holdback and legal hypothec guide 5.3 (9), Montréal renovation permit 20.7 (13), GST/QST 33.0 (43; was 15.5), RBQ licence 40.8 (10), CNESST 47.2 (13).
+- **City and trade pages:** trade pages grew to 234 impressions (was 116) at 55.5; city pages fell to 165 (was 196) at 60.0. The French renovation trade page has the most (102 at 56.7). The French Montréal welder page still leads the city pages (61 at 74.1).
+- **Top 20, small numbers:** home page 17.2 (8), English electrician trade page 5.6 (5), French Word quote template 15.4 (14), pricing-a-job guide 15.7 (13), contractor insurance 14.7 (9), collecting payment 7.2 (6).
+
+**Targets (6 weeks, about 2026-12-31)**
+
+| Target | Now | Status |
+|---|---|---|
+| Average position under 30 | 49.7 (tools 25.1, home 23.9) | Not met |
+| At least 5 clicks a week | 1 | Not met |
+| "Discovered – currently not indexed" under 40 | 42 (was 45) | Not met, close |
+| First organic sign-ups (GA4) | not checked | – |
+
+8-week rule (about 2027-01-14): site-wide position has not moved in the two weeks since S3–S6 shipped (48.5 → 49.2 → 49.7). Five weeks remain before the call. If it is still around 50 by then, authority is the bottleneck and S6 comes first.
+
+**Indexing (Pages report, last updated by Google 3 December)**
+
+| Status | Pages |
+|---|---|
+| Indexed | 446 (was 444) |
+| Not indexed | 283 (was 268) |
+| Alternative page with proper canonical (www and other duplicates, harmless) | 190 |
+| Discovered – currently not indexed | 42 (was 45; target under 40) |
+| Page with redirect | 29 (was 16) |
+| Crawled – currently not indexed | 10 |
+| Excluded by noindex | 7 (was 4) |
+| Soft 404 | 2 |
+| Not found (404) | 2 (was 1) |
+| Duplicate, Google chose a different canonical | 1 |
+
+**Actions this week**
+- IndexNow: skipped. No site changes since 30 November (last site commit 27 November).
+- **Owner:**
+  - The feature pages are now in the index but mostly on pages 6–8. Internal links from the tools that rank (holdback, markup) to the feature pages are the cheap lever; outside links (S6) are the main one.
+  - The new 404 (now 2) and the rise in redirects (16 → 29) are probably the retired city and blog URLs being recrawled; worth a look in the Pages report.
+- **GA4 organic sign-ups:** not checked (this run has no GA4 access).
+
 ## Week ending 2026-11-29 (report 2026-11-30)
 
 Search Console data runs to 28 November (22–28 November). It is the first week that includes S3–S6 (shipped 24–25 November), but only 3–4 days after the deploys.

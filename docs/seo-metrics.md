@@ -16,6 +16,96 @@ Families are grouped by URL. "Blog" includes retired posts (merged or noindexed)
 
 ---
 
+## Week ending 2026-12-20 (report 2026-12-21)
+
+Search Console data runs to 19 December (13–19 December). Last week's run could not read the property, so the comparison is with the week ending 2026-12-06 (two weeks ago). No site changes were deployed since 7 December.
+
+**Totals**
+
+| Window | Clicks | Impressions | CTR | Avg position |
+|---|---|---|---|---|
+| Last 7 days | 6 | 1.71k (1,755 summed by page) | 0.4 % | 43.5 |
+| Last 28 days | 15 | 6.34k | 0.2 % | 47.2 |
+| Last 3 months | 31 | 10.7k | 0.3 % | 46.3 |
+| Last week (7 days) | no data | no data | – | – |
+| Two weeks ago (7 days to 5 December) | 1 | 1.45k | 0.1 % | 49.7 |
+| Baseline (3 months) | 17 | 4.61k | 0.4 % | 46 |
+
+**By page family, last 7 days**
+
+| Family | Pages with impressions | Clicks | Impressions | Avg position |
+|---|---|---|---|---|
+| Blog (all, incl. retired) | 26 | 1 | 684 | 33.4 |
+| Trade pages (EN + FR) | 31 | 0 | 588 | 48.5 |
+| Features (EN + FR) | 4 | 0 | 235 | 69.1 |
+| Tools (EN + FR) | 7 | 2 | 104 | 20.5 |
+| French guides | 3 | 0 | 27 | 40.3 |
+| City pages | 13 | 1 | 25 | 36.0 |
+| Compare | 2 | 0 | 18 | 27.0 |
+| Home (EN + FR) | 2 | 2 | 15 | 3.9 |
+| Provinces | 2 | 0 | 12 | 80.8 |
+| Other (incl. help) | 9 | 0 | 47 | 42.5 |
+
+**What it says**
+- **Clicks:** 6 (was 1 two weeks ago), the most in any week so far. Home page 2 (11 impressions, position 4.0), holdback-by-province article 1 (69, position 8.3), English labour rate calculator 1 (46, position 23.5), French hourly rate calculator 1 (25, position 28.2), Toronto building consultant city page 1 (1, position 13.0).
+- **Totals:** 7-day impressions rose 18 % against two weeks ago (1.45k → 1.71k) and average position moved from 49.7 to 43.5, the first move since S3–S6 shipped. The 28-day window is at 15 clicks, 6.34k impressions, position 47.2 (was 9, 5.09k, 50.7). The 3-month window is above the baseline on clicks (31 vs 17) and impressions (10.7k vs 4.61k); position is the same (46.3 vs 46).
+- **Blog:** 684 impressions at 33.4 (was 606 at 50.7). The two retired posts have mostly dropped out: windows and doors 12 (was 186) and concrete driveway 48 (was 133), 9 % of blog impressions instead of 53 %. Live articles now carry the family: best quoting software 131 at 51.2, quoting an electrical job 103 at 32.3, pillar quote guide 101 at 52.0 (was 37 at 66.8), free quote template 90 at 18.9, holdback by province 69 at 8.3 (was 31 at 17.3). Part of the better site-wide position comes from the retired posts, which sat deep, no longer being counted.
+- **Trade pages:** 31 pages with impressions (was 21), 588 in all (was 234) at 48.5 (was 55.5). The French pages take 424 of them: general contractor 128 at 82.9, renovation 116 at 38.8 (was 102 at 56.7), windows and doors 64 at 66.1. The French Word quote template is at 4.5 (34 impressions; was 15.4 with 14).
+- **City pages:** 13 pages with 25 impressions (was 20 pages, 165). The French Montréal welder page, which led the family at 61 impressions, no longer shows. One row is a `www.` address (painter, Toronto, 3 impressions).
+- **Features:** 235 impressions (was 145) on 4 pages (was 7), still deep at 69.1. Invoicing software 164 at 71.2 (was 62 at 72.0), job costing 45 at 73.8, estimating 22 at 55.6 (was 14 at 59.5), e-signature 4 at 6.0. No French feature page had impressions this week. The calculator-to-feature links shipped on 7 December have not changed the feature pages' positions yet.
+- **Tools:** 104 impressions (was 142) at 20.5 (was 25.1), 2 clicks. English labour rate 23.5 (was 31.2), French hourly rate 28.2 (was 26.7), markup 12.8, French tools hub 7.3, sales-tax 9.6, French holdback 4.3 (3 impressions), English holdback 22.0 (2 impressions; was 13.8).
+- **French guides:** 3 pages with 27 impressions (was 5 pages, 88). GST/QST 36.2 (21; was 33.0 with 43), guides hub 58.8 (5), RBQ licence 35.0 (1). The holdback, Montréal permit and CNESST guides had none.
+- **Top 20, small numbers:** HST on renovation quotes 19.2 (15), French plumber 11.6 (14), pricing-a-job guide 14.2 (13), HVAC technician 5.9 (10), subcontractors article 11.3 (9), welder 13.6 (9), air-conditioning installer 5.6 (8), mason 5.4 (7), landscaping-job article 9.4 (7), contractor insurance 16.0 (7).
+
+**Targets (6 weeks, about 2026-12-31)**
+
+| Target | Now | Status |
+|---|---|---|
+| Average position under 30 | 43.5 (tools 20.5, home 3.9, blog 33.4) | Not met |
+| At least 5 clicks a week | 6 | Met this week, for the first time |
+| "Discovered – currently not indexed" under 40 | 5 (was 42) | Met |
+| First organic sign-ups (GA4) | not checked | – |
+
+8-week rule (about 2027-01-14): site-wide position moved for the first time, 49.7 → 43.5, with no data for the week between. It is one week of data and still far from 30. Three reports remain before the call; if position is back near 50 or stuck in the mid-40s by then, authority is the bottleneck and S6 comes first.
+
+**Indexing (Pages report, last updated by Google 17 December)**
+
+| Status | Pages |
+|---|---|
+| Indexed | 292 (was 446 on 3 December) |
+| Not indexed | 425 (was 283) |
+| Alternative page with proper canonical (www and other duplicates, harmless) | 141 (was 190) |
+| Page with redirect | 139 (was 29) |
+| Crawled – currently not indexed | 86 (was 10) |
+| Excluded by noindex | 44 (was 7) |
+| Discovered – currently not indexed | 5 (was 42; target under 40) |
+| Blocked by robots.txt | 4 (new) |
+| Not found (404) | 3 (was 2) |
+| Soft 404 | 2 |
+| Duplicate, Google chose a different canonical | 1 |
+
+Indexed pages fell by 154 in two weeks while redirects rose by 110, noindex by 37 and "Crawled – currently not indexed" by 76. The size of the redirect and noindex rises fits the city pages and blog posts retired in November being recrawled, but this run did not open the URL lists to confirm it. The "Discovered" count met its target mainly because Google has now crawled those pages; 86 crawled pages are still left out of the index.
+
+**Actions this week**
+- IndexNow: skipped. No site changes since 14 December (last site commit 7 December, 0de6fd0). The ping owed for that 7 December change cannot be sent with `--since=2026-12-07`: the sitemap's newest `lastmod` is 27 November, so the command would send 0 URLs. It needs either the calculator pages' `lastmod` updated or their URLs passed to the script directly.
+- **Owner:**
+  - Open the Pages report and look at the URLs under "Crawled – currently not indexed" (86), "Excluded by noindex" (44) and "Blocked by robots.txt" (4). If they are only retired city pages and blog posts, nothing is needed. If live pages are in those lists (French feature pages and French guides lost their impressions this week), that is the first thing to fix.
+  - Feature pages have more impressions but stay on pages 6–8 (invoicing software 164 at 71.2). Internal links alone have not moved them; outside links (S6) remain the main lever.
+- **GA4 organic sign-ups:** not checked (this run has no GA4 access).
+
+## Week ending 2026-12-13 (report 2026-12-14)
+
+**No Search Console data this week.** The scheduled run could not read the property: the Chrome profile it uses is signed in to Google accounts that don't have access to `sc-domain:quoteai.ca` ("Oops, you don't have access to this property"). The run did not sign in or switch accounts. Totals, page families, indexing and targets are not filled in; next week's report compares against 2026-12-06.
+
+**Site changes since the last report:** one, on 7 December (0de6fd0): each calculator page (EN + FR) now links to two matching feature pages. This is the internal-links step suggested last week; its effect should show from next week's data.
+
+**Targets (6 weeks, about 2026-12-31):** not checked this week. Last known: position 49.7, 1 click a week, 42 discovered – not indexed. 8-week rule (about 2027-01-14): unchanged; four weeks remain.
+
+**Actions this week**
+- IndexNow: not run. The ping for the 7 December change (`npx tsx scripts/indexnow.ts --since=2026-12-07`) waits for the next run that can complete.
+- **Owner:** make sure the Chrome profile Claude uses is signed in to the Google account that owns the Search Console property (or add one of the signed-in accounts as a user on the property), so next Monday's run can read it.
+- **GA4 organic sign-ups:** not checked (this run has no GA4 access).
+
 ## Week ending 2026-12-06 (report 2026-12-07)
 
 Search Console data runs to 5 December (29 November – 5 December). It is the first full week after S3–S6 shipped (24–25 November). No site changes were deployed this week.
